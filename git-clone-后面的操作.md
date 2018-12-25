@@ -1,0 +1,1 @@
+的先dos2unix一下 因为是在Windows下写的脚本 现阶段还没有弄成linux的上传
